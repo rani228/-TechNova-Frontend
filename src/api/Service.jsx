@@ -1,10 +1,26 @@
 import { client } from "../sanity/client";
 
 export async function getServicesPage() {
-  const query = `*[_type == "servicesPage"][0]{
-    heading,
-    subHeading,
-    services[] { title, description, icon }
-  }`;
-  return await client.fetch(query);
+  try {
+    const data = await client.fetch(
+      `*[_type == "servicesPage"][0]{
+        topBanner{
+          description,
+          "imageUrl": image.asset->url
+        },
+        services[]{
+          title,
+          category,
+          description,
+          details,
+          features,
+          "imageUrl": image.asset->url
+        }
+      }`
+    );
+    return data || {};
+  } catch (error) {
+    console.log("Services API Error:", error);
+    return {};
+  }
 }

@@ -1,13 +1,28 @@
 import { client } from "../sanity/client";
 
 export async function getHomePage() {
-  const query = `*[_type == "homePage"][0]{
-    heroHeading,
+  return await client.fetch(`*[_type == "homePage"][0]{
+    heroHeadingLine1,
+    heroHeadingLine2,
     heroSubHeading,
     heroDescription,
     heroButtonText,
+    heroBottomText,
+    aboutHeading,
+    aboutHighlight,
+    aboutDescription1,
+    aboutDescription2,
+    aboutServices[]{ _key, title },
+    servicesTag,
+    servicesHeading,
+    servicesHighlight,
+    servicesDescription,
+    services[]{ _key, title, description },
     whyChooseHeading,
-    features[] { title, description }
-  }`;
-  return await client.fetch(query);
+    whyChooseDescription,
+    features[]{ _key, title, description },
+    technologies[]{ _key, name, description, category },
+    ctaTitle,
+    ctaDescription
+  }`);
 }

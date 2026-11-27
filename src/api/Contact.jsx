@@ -1,8 +1,56 @@
-
 import { client } from "../sanity/client";
 
-const contactPageQuery = `*[_type == "contactPage"][0]{heading, intro}`;
-
 export async function getContactPage() {
-  return client.fetch(contactPageQuery);
+  try {
+    const data = await client.fetch(
+      `*[_type == "contactPage"][0]{
+        title,
+        heading,
+        intro,
+        address,
+        email,
+        phone,
+        phoneLink,
+     
+        mapUrl,
+        mapLink,
+        topBanner{
+          heading,
+          description,
+          "imageUrl": image.asset->url
+        },
+        stats[]{
+          value,
+          label
+        },
+        form{
+          heading,
+          description,
+          nameLabel,
+          namePlaceholder,
+          emailLabel,
+          emailPlaceholder,
+          phoneLabel,
+          phonePlaceholder,
+          phoneHint,
+          inquiryTypes,
+          services,
+          privacyText,
+          buttonText
+        },
+        social{
+          facebook,
+          instagram,
+          twitter,
+          linkedin,
+          youtube,
+          whatsapp
+        }
+      }`
+    );
+    return data || null;
+  } catch (error) {
+    console.log("Contact API Error:", error);
+    return null;
+  }
 }

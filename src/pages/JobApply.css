@@ -1,0 +1,1558 @@
+/* ================= JOB APPLY - FULL CSS ================= */
+*{box-sizing:border-box}
+.apply-page{width:100%;max-width:1200px;margin:0 auto;padding:0 20px 40px;font-family:Inter,system-ui,sans-serif;background:#f8fafc;color:#111827;overflow-x:hidden}
+.apply-page-head{display:flex;align-items:center;gap:16px;padding:22px 0 16px}
+.apply-page-head>button{width:42px;height:42px;border:1.5px solid #e5e7eb;background:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0}
+.apply-page-head-main{flex:1}
+.apply-page-head-main h1{font-size:26px;margin:0;line-height:1.3}
+.apply-page-head-main h1 span{color:#2563eb}
+.apply-page-head-main p{display:flex;align-items:center;gap:6px;font-size:13px;color:#6b7280;margin:6px 0 0;flex-wrap:wrap}
+.apply-job-id{font-size:12px;background:#fff;border:1.5px solid #e5e7eb;padding:8px 12px;border-radius:20px;white-space:nowrap}
+
+/* Progress */
+.apply-progress-wrap{background:#fff;border:1.5px solid #e5e7eb;border-radius:14px;padding:16px 16px 8px;margin-bottom:16px}
+.apply-progress-top{display:flex;justify-content:space-between;font-size:13px;font-weight:600;margin-bottom:10px}
+.apply-progress-bar{height:7px;background:#e5e7eb;border-radius:10px;overflow:hidden}
+.apply-progress-bar>div{height:100%;background:#2563eb;border-radius:10px;transition:.3s}
+.apply-stepper{display:flex;justify-content:space-between;margin-top:14px}
+.apply-step{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;background:none;border:none;cursor:pointer;position:relative;padding:0 2px}
+.apply-step span{width:38px;height:38px;border-radius:50%;background:#eef2ff;color:#6b7280;display:flex;align-items:center;justify-content:center;font-size:15px;border:1.5px solid #e5e7eb;flex-shrink:0}
+.apply-step.active span{background:#2563eb;color:#fff;border-color:#2563eb}
+.apply-step.done span{background:#16a34a;color:#fff;border-color:#16a34a}
+.apply-step label{font-size:11px;color:#6b7280;text-align:center;line-height:1.3;cursor:pointer}
+.apply-step.active label{color:#2563eb;font-weight:700}
+.apply-step em{position:absolute;top:19px;left:calc(50% + 22px);width:calc(100% - 44px);height:2px;background:#e5e7eb}
+.apply-error{display:flex;gap:8px;align-items:center;background:#fef2f2;border:1.5px solid #fecaca;color:#dc2626;padding:12px 14px;border-radius:10px;font-size:13.5px;margin-bottom:14px;line-height:1.5}
+
+/* Body */
+.apply-page-body{display:flex;gap:20px;align-items:flex-start}
+.apply-page-main{flex:1;min-width:0}
+.apply-sidebar{width:320px;flex-shrink:0;display:flex;flex-direction:column;gap:16px}
+.apply-card{background:#fff;border:1.5px solid #e5e7eb;border-radius:16px;padding:24px;box-shadow:0 2px 10px rgba(0,0,0,.04)}
+.apply-card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:16px}
+.apply-card-head h2{font-size:20px;margin:0}
+.apply-card-head p{font-size:13.5px;color:#6b7280;margin:6px 0 0;line-height:1.6}
+.apply-step-badge{font-size:11px;font-weight:700;background:#eff6ff;color:#2563eb;padding:6px 10px;border-radius:20px;white-space:nowrap;border:1px solid #dbeafe}
+.apply-sec{font-size:11px;letter-spacing:1.5px;font-weight:800;color:#2563eb;margin:20px 0 12px}
+.apply-grid-2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+.apply-field{display:flex;flex-direction:column;gap:7px;margin-bottom:16px}
+.apply-grid-2 .apply-field{margin-bottom:0}
+.apply-field label{font-size:13px;font-weight:600}
+.apply-field label span{font-weight:400;color:#9ca3af;font-size:12px}
+.apply-field input,.apply-field select,.apply-field textarea{width:100%;padding:12px 13px;border:1.5px solid #d1d5db;border-radius:10px;font-size:14px;background:#fff;color:#111827;outline:none}
+.apply-field textarea{min-height:80px;resize:vertical}
+.apply-field input:focus,.apply-field select:focus,.apply-field textarea:focus{border-color:#2563eb;box-shadow:0 0 0 3px rgba(37,99,235,.12)}
+.apply-count{font-size:11.5px;color:#2563eb;font-weight:600}
+.apply-hint{font-size:13px;color:#6b7280;margin:0 0 10px}
+
+/* ======================================================
+   WHATSAPP - FINAL ✅ - Tujha CSS + Border Add
+   ====================================================== */
+
+/* 1. Top Row - Label Left + Checkbox Right */
+.whatsapp-top{
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 10px !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  margin-bottom: 8px !important;
+  padding: 0 !important;
+}
+
+/* 2. Same as Mobile - Checkbox Row */
+.apply-check{
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  gap: 7px !important;
+  color: #2563eb !important;
+  white-space: nowrap !important;
+  cursor: pointer !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.apply-check input{
+  width: 18px !important;
+  height: 18px !important;
+  min-width: 18px !important;
+  min-height: 18px !important;
+  accent-color: #2563eb !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  cursor: pointer !important;
+}
+
+/* 3. Bahercha Box - Border Nako */
+.whatsapp-field{
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* 4. WhatsApp Input Box - Border Add - Itar Input Sarka ✅ */
+.whatsapp-field > input,
+.whatsapp-field input[type="tel"]{
+  width: 100% !important;
+  height: 48px !important;
+  min-height: 48px !important;
+  padding: 0 14px !important;
+  border: 1.5px solid #dbe7f3 !important;
+  border-radius: 10px !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: #ffffff !important;
+  color: #111827 !important;
+  font-size: 14px !important;
+  box-sizing: border-box !important;
+  display: block !important;
+}
+
+/* 5. Focus - Blue Border */
+.whatsapp-field > input:focus,
+.whatsapp-field input[type="tel"]:focus{
+  border: 2px solid #0a6cff !important;
+  outline: none !important;
+  box-shadow: 0 0 0 3px rgba(10,108,255,0.12) !important;
+  background: #fff !important;
+}
+
+/* 6. Disabled - Same as Mobile Tick Kelyavar - Tujha Wala + Border ✅ */
+.whatsapp-field > input:disabled,
+.whatsapp-field input[type="tel"]:disabled{
+  background: #f3f4f6 !important;
+  border: 1.5px solid #dbe7f3 !important;
+  color: #6b7280 !important;
+  opacity: 1 !important;
+  cursor: not-allowed !important;
+}
+
+/* 7. Placeholder */
+.whatsapp-field > input::placeholder{
+  color: #9ca3af !important;
+}
+
+
+/* ❌ HA DELETE KARA - Hach Border Ghalavtoy */
+.whatsapp-field input{
+  border: 1px solid #e5e7eb !important;
+}
+.whatsapp-field input:focus{
+  border: 1px solid #e5e7eb !important;
+}
+/* Radio / Tags / Upload / Review */
+.apply-radio-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+.apply-radio-grid label{display:flex;gap:10px;align-items:flex-start;border:1.5px solid #e5e7eb;padding:14px;border-radius:12px;cursor:pointer;position:relative;background:#fff}
+.apply-radio-grid label.active{border-color:#2563eb;background:#eff6ff}
+.apply-radio-grid input{display:none}
+.apply-radio-dot{width:20px;height:20px;border:2px solid #d1d5db;border-radius:50%;flex-shrink:0;margin-top:2px}
+.apply-radio-grid label.active .apply-radio-dot{border-color:#2563eb;box-shadow:inset 0 0 0 5px #2563eb}
+.apply-radio-grid label div b{display:block;font-size:14px}
+.apply-radio-grid label div span{font-size:12.5px;color:#6b7280;line-height:1.5}
+.apply-radio-check{position:absolute;right:10px;top:10px;color:#2563eb;font-size:13px}
+.apply-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.apply-tags button{padding:8px 12px;border:1.5px solid #e5e7eb;background:#fff;border-radius:20px;font-size:13px;cursor:pointer}
+.apply-tags button.selected{background:#2563eb;color:#fff;border-color:#2563eb}
+.apply-upload{display:flex;align-items:center;gap:14px;border:1.5px dashed #93c5fd;background:#eff6ff;padding:18px;border-radius:12px;cursor:pointer;margin-bottom:12px}
+.apply-upload input{display:none}
+.apply-upload-icon{width:44px;height:44px;background:#2563eb;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
+.apply-upload-text{flex:1}
+.apply-upload-text b{display:block;font-size:14px}
+.apply-upload-text span{font-size:12px;color:#6b7280}
+.apply-upload-btn{background:#2563eb;color:#fff;padding:9px 14px;border-radius:8px;font-size:13px;white-space:nowrap}
+.apply-file-ok{color:#16a34a;font-size:13px;font-weight:600;display:flex;gap:6px;align-items:center}
+.apply-review>div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #f3f4f6}
+.apply-review span{color:#6b7280;font-size:13px}
+.apply-review b{font-size:13.5px;text-align:right;word-break:break-word}
+.apply-agree{display:flex;gap:8px;font-size:13px;line-height:1.6;margin-top:16px;align-items:flex-start}
+.apply-agree input{width:17px;height:17px;accent-color:#2563eb;margin-top:2px;flex-shrink:0}
+
+/* Footer / Sidebar */
+.apply-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px}
+.apply-back,.apply-continue{display:flex;align-items:center;gap:8px;padding:13px 20px;border-radius:10px;font-size:14px;font-weight:600;cursor:pointer;border:none}
+.apply-back{background:#fff;border:1.5px solid #e5e7eb;color:#111827}
+.apply-continue{background:#2563eb;color:#fff}
+.apply-back:disabled{opacity:.5}
+.apply-footer-hint{font-size:13px;color:#6b7280}
+.apply-summary,.apply-tips,.apply-help{background:#fff;border:1.5px solid #e5e7eb;border-radius:14px;padding:18px}
+.apply-summary h3,.apply-tips h3{font-size:16px;margin:0 0 14px}
+.apply-summary>div{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #f3f4f6;font-size:13.5px}
+.apply-summary>div b{text-align:right}
+.apply-summary .green{color:#16a34a}
+.apply-summary-note{font-size:12.5px!important;color:#6b7280!important;line-height:1.6!important;border:none!important;padding-top:10px!important}
+.tip-item{display:flex;gap:10px;margin-bottom:12px}
+.tip-num{width:24px;height:24px;background:#2563eb;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0}
+.tip-item p{font-size:13px;line-height:1.6;margin:0}
+.apply-help b{display:block;font-size:14px}
+.apply-help span{color:#2563eb;font-size:13px;font-weight:600}
+.apply-help p{font-size:12.5px;color:#6b7280;margin:6px 0 0}
+.apply-success-page{max-width:600px;margin:60px auto;text-align:center;background:#fff;border:1.5px solid #e5e7eb;border-radius:16px;padding:36px 24px}
+.apply-success-icon{width:64px;height:64px;background:#16a34a;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;margin:0 auto 14px}
+.apply-success-badge{font-size:11px;letter-spacing:2px;font-weight:800;color:#2563eb}
+.apply-success-page h1{font-size:24px}
+.apply-success-page p{color:#6b7280;line-height:1.7;font-size:14px}
+.apply-success-actions{display:flex;gap:10px;justify-content:center;margin-top:20px}
+.apply-success-actions button{background:#2563eb;color:#fff;border:none;padding:12px 18px;border-radius:10px;font-weight:600;cursor:pointer;display:flex;gap:8px;align-items:center}
+.apply-success-actions button.outline{background:#fff;color:#111827;border:1.5px solid #e5e7eb}
+
+/* ================= 360px ================= */
+@media (max-width:360px){
+.apply-page{padding:0 0 24px}
+.apply-page-head{flex-direction:column;align-items:flex-start;gap:10px;padding:16px 12px 12px}
+.apply-page-head>button{width:36px;height:36px}
+.apply-page-head-main h1{font-size:19px}
+.apply-page-head-main h1 span{display:block}
+.apply-page-head-main p{font-size:12px;line-height:1.6}
+.apply-job-id{align-self:flex-start;font-size:11px}
+.apply-progress-wrap{margin:0 12px 12px;padding:14px 0 6px;border-radius:14px}
+.apply-progress-top,.apply-progress-bar{margin:0 14px}
+.apply-progress-top{font-size:11.5px}
+.apply-stepper{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;-webkit-overflow-scrolling:touch!important;gap:0!important;padding:8px 20px 10px 12px!important;scrollbar-width:thin;scrollbar-color:#2563eb #e5e7eb}
+.apply-stepper::-webkit-scrollbar{display:block!important;height:5px!important}
+.apply-stepper::-webkit-scrollbar-track{background:#e5e7eb;border-radius:10px}
+.apply-stepper::-webkit-scrollbar-thumb{background:#2563eb;border-radius:10px}
+.apply-step{flex:0 0 56px!important;min-width:56px!important}
+.apply-step span{width:34px;height:34px;font-size:13px}
+.apply-step label{font-size:9.5px;line-height:1.25}
+.apply-step em{display:none!important}
+.apply-page-body{flex-direction:column;padding:0 12px;gap:14px}
+.apply-page-main,.apply-sidebar{width:100%}
+.apply-card{padding:18px 13px;border-radius:14px}
+.apply-card-head{flex-direction:column;gap:8px}
+.apply-card-head h2{font-size:18px}
+.apply-card-head p{font-size:12.5px}
+.apply-grid-2{grid-template-columns:1fr!important;gap:0}
+.apply-grid-2 .apply-field{margin-bottom:14px}
+.apply-field label{font-size:12.5px}
+.apply-field input,.apply-field select,.apply-field textarea{font-size:14px;padding:11px 12px}
+.whatsapp-top{flex-direction:row!important;justify-content:space-between!important}
+.apply-radio-grid{grid-template-columns:1fr!important}
+.apply-upload{flex-direction:column;text-align:center}
+.apply-review>div{flex-direction:column;gap:3px;align-items:flex-start}
+.apply-review b{text-align:left}
+.apply-footer{flex-wrap:wrap}
+.apply-footer-hint{display:none}
+.apply-back,.apply-continue{flex:1;justify-content:center;padding:12px 8px;font-size:13.5px;white-space:nowrap}
+.apply-success-page{margin:20px 12px;padding:24px 14px}
+.apply-success-actions{flex-direction:column}
+.apply-success-actions button{width:100%;justify-content:center}
+.apply-error{margin:0 12px 12px}
+}
+
+
+/* ===== FORM BORDER - FINAL ===== */
+@media (max-width: 360px) {
+  /* 1. Bahercha Form Box - Border ✅ */
+  .apply-card {
+    border: 2px solid #2563eb !important;
+    border-radius: 16px !important;
+    background: #ffffff !important;
+    box-shadow: 0 4px 14px rgba(37,99,235,0.12) !important;
+    padding: 18px 14px !important;
+  }
+
+  /* 2. Aatle Sagale Input / Select - Border ✅ */
+  .apply-field input,
+  .apply-field select,
+  .apply-field textarea,
+  .whatsapp-field > input {
+    border: 1.5px solid #94a3b8 !important;
+    border-radius: 10px !important;
+    background: #ffffff !important;
+    outline: none !important;
+  }
+
+  /* 3. Click Kelyavar - Blue Border ✅ */
+  .apply-field input:focus,
+  .apply-field select:focus,
+  .apply-field textarea:focus {
+    border: 2px solid #2563eb !important;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.15) !important;
+  }
+
+  /* 4. WhatsApp Box La Pan Border ✅ */
+  .whatsapp-field {
+    border: 1.5px solid #e5e7eb !important;
+    border-radius: 12px !important;
+    padding: 12px !important;
+    background: #f8fafc !important;
+  }
+  .whatsapp-field > input {
+    background: #ffffff !important;
+  }
+}
+
+
+/* ===== BORDER ADD - 360px - FINAL ===== */
+@media (max-width: 360px) {
+  /* 1. Varacha - Apply For Backend Developer - Box Border ✅ */
+  .apply-page-head {
+    border: 1.5px solid #e5e7eb !important;
+    border-radius: 16px !important;
+    background: #ffffff !important;
+    padding: 16px 14px !important;
+    margin: 12px 12px 10px 12px !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04) !important;
+  }
+
+  /* 2. Madhala - Step 1 of 7 - Stepper Box Border ✅ */
+  .apply-progress-wrap {
+    border: 1.5px solid #e5e7eb !important;
+    border-radius: 16px !important;
+    background: #ffffff !important;
+    margin: 0 12px 12px 12px !important;
+    padding: 14px 0 8px 0 !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04) !important;
+  }
+
+  /* 3. KhAlcha - Personal Info Form - Box Border ✅ */
+  .apply-card {
+    border: 1.5px solid #e5e7eb !important;
+    border-radius: 16px !important;
+    background: #ffffff !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04) !important;
+  }
+
+  /* 4. Aatle Input - Border ✅ */
+  .apply-field input,
+  .apply-field select,
+  .apply-field textarea {
+    border: 1.5px solid #cbd5e1 !important;
+    border-radius: 10px !important;
+    background: #ffffff !important;
+  }
+  .apply-field input:focus,
+  .apply-field select:focus,
+  .apply-field textarea:focus {
+    border-color: #2563eb !important;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.12) !important;
+  }
+
+  /* 5. Body Chi Side Gap - Border Baher Nahi Janar ✅ */
+  .apply-page-body {
+    padding: 0 12px !important;
+  }
+  .apply-page {
+    background: #f8fafc !important;
+  }
+}
+
+/* ===== ALL CARD FORM BORDER - FINAL ===== */
+.apply-card,
+.apply-summary,
+.apply-tips,
+.apply-help,
+.apply-success-page,
+.apply-progress-wrap,
+.apply-page-head {
+  border: 1.5px solid #dbeafe !important;
+  border-radius: 16px !important;
+  background: #ffffff !important;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05) !important;
+}
+
+/* Aatle Chhote Card - Radio / Upload */
+.apply-radio-grid label,
+.apply-upload {
+  border: 1.5px solid #e5e7eb !important;
+  border-radius: 12px !important;
+  background: #ffffff !important;
+}
+.apply-radio-grid label.active {
+  border-color: #2563eb !important;
+  background: #eff6ff !important;
+}
+
+/* Input Border */
+.apply-field input,
+.apply-field select,
+.apply-field textarea {
+  border: 1.5px solid #cbd5e1 !important;
+  border-radius: 10px !important;
+}
+
+/* 360px La Pan Same */
+@media (max-width: 360px) {
+  .apply-page-head {
+    margin: 12px 12px 10px 12px !important;
+    padding: 16px 14px !important;
+  }
+  .apply-progress-wrap {
+    margin: 0 12px 12px 12px !important;
+    padding: 14px 0 8px 0 !important;
+  }
+  .apply-card,
+  .apply-summary,
+  .apply-tips,
+  .apply-help {
+    border: 1.5px solid #dbeafe !important;
+    border-radius: 16px !important;
+  }
+  .apply-page-body {
+    padding: 0 12px 20px 12px !important;
+  }
+}
+
+/* ===== DARK LINE OUTLINE - ALL - FINAL ===== */
+.apply-page-head,
+.apply-progress-wrap,
+.apply-card,
+.apply-summary,
+.apply-tips,
+.apply-help,
+.apply-success-page {
+  border: 2px solid #111827 !important;
+  outline: 1px solid #111827 !important;
+  outline-offset: -1px !important;
+  border-radius: 16px !important;
+  background: #ffffff !important;
+  box-shadow: none !important;
+}
+
+/* Input / Select - Dark Outline ✅ */
+.apply-field input,
+.apply-field select,
+.apply-field textarea,
+.whatsapp-field > input {
+  border: 2px solid #111827 !important;
+  outline: none !important;
+  border-radius: 10px !important;
+  background: #ffffff !important;
+}
+.apply-field input:focus,
+.apply-field select:focus,
+.apply-field textarea:focus {
+  border: 2px solid #000000 !important;
+  outline: 2px solid #000000 !important;
+  outline-offset: 1px !important;
+  box-shadow: none !important;
+}
+
+/* Radio / Upload Card - Dark Outline ✅ */
+.apply-radio-grid label,
+.apply-upload,
+.apply-tags button {
+  border: 2px solid #111827 !important;
+  border-radius: 12px !important;
+}
+.apply-radio-grid label.active {
+  border: 2px solid #000000 !important;
+  background: #eff6ff !important;
+}
+
+/* Button - Dark Outline ✅ */
+.apply-back,
+.apply-continue,
+.apply-success-actions button {
+  border: 2px solid #111827 !important;
+  outline: none !important;
+}
+
+/* 360px La Pan Same Dark */
+@media (max-width: 360px) {
+  .apply-page-head {
+    margin: 12px 12px 10px 12px !important;
+    padding: 16px 14px !important;
+  }
+  .apply-progress-wrap {
+    margin: 0 12px 12px 12px !important;
+    padding: 14px 0 8px 0 !important;
+  }
+  .apply-page-body {
+    padding: 0 12px 20px 12px !important;
+  }
+}
+
+
+/* ===== MARGIN + FIELD NORMAL OUTLINE - FINAL ===== */
+@media (max-width: 360px) {
+  /* 1. Saglya Card La Margin - Chikatnar Nahi ✅ */
+  .apply-page-head {
+    margin: 14px 14px 12px 14px !important;
+    border: 2px solid #111827 !important;
+    border-radius: 16px !important;
+    padding: 16px 14px !important;
+  }
+  .apply-progress-wrap {
+    margin: 0 14px 14px 14px !important;
+    border: 2px solid #111827 !important;
+    border-radius: 16px !important;
+    padding: 14px 0 10px 0 !important;
+  }
+  .apply-card {
+    margin: 0 0 14px 0 !important;
+    border: 2px solid #111827 !important;
+    border-radius: 16px !important;
+  }
+  .apply-page-body {
+    padding: 0 14px 20px 14px !important;
+    gap: 14px !important;
+  }
+  .apply-summary,
+  .apply-tips,
+  .apply-help {
+    margin-bottom: 2px !important;
+    border: 2px solid #111827 !important;
+  }
+
+  /* 2. Field La NORMAL Outline - Dark Nako ✅ */
+  .apply-field input,
+  .apply-field select,
+  .apply-field textarea,
+  .whatsapp-field > input {
+    border: 1.5px solid #cbd5e1 !important;
+    outline: none !important;
+    border-radius: 10px !important;
+    background: #ffffff !important;
+    box-shadow: none !important;
+  }
+  .apply-field input:focus,
+  .apply-field select:focus,
+  .apply-field textarea:focus {
+    border: 1.5px solid #2563eb !important;
+    outline: none !important;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.12) !important;
+  }
+
+  /* 3. Field Madhe Gap - Margin ✅ */
+  .apply-field {
+    margin-bottom: 14px !important;
+  }
+  .apply-grid-2 {
+    gap: 0 !important;
+  }
+}
+
+
+/* ===== DONHI MADHE MARGIN + GAP - FINAL ===== */
+@media (max-width: 360px) {
+  /* 1. Varacha Card - Khali Gap ✅ */
+  .apply-page-head {
+    margin: 14px 14px 16px 14px !important;
+    padding: 16px 14px !important;
+  }
+
+  /* 2. Madhala Card - Var-Khali Gap ✅ */
+  .apply-progress-wrap {
+    margin: 0 14px 16px 14px !important;
+    padding: 14px 0 12px 0 !important;
+  }
+
+  /* 3. Form Card - Var Gap ✅ */
+  .apply-page-body {
+    padding: 0 14px 20px 14px !important;
+    gap: 16px !important;
+  }
+  .apply-card {
+    margin-bottom: 16px !important;
+  }
+}
+
+
+
+/* ===== STEP 1 TO 7 - VARTI GAP - FINAL ===== */
+@media (max-width: 360px) {
+  /* Varacha Card Khali Gap ✅ */
+  .apply-page-head {
+    margin: 10px 14px 18px 14px !important;
+  }
+
+  /* Step Card - Varti Gap + Aat Varti Space ✅ */
+  .apply-progress-wrap {
+    margin-top: 0 !important;
+    margin-bottom: 16px !important;
+    padding-top: 18px !important;
+  }
+  .apply-progress-top {
+    padding-top: 0px !important;
+    margin-bottom: 12px !important;
+  }
+}
+
+
+/* ===== HEADER CARD - SMALL SIZE - 360px ===== */
+@media (max-width: 360px) {
+  .apply-page-head {
+    padding: 12px 12px !important;
+    margin: 10px 14px 14px 14px !important;
+    border-radius: 14px !important;
+    gap: 8px !important;
+  }
+  .apply-page-head > button {
+    width: 32px !important;
+    height: 32px !important;
+    font-size: 13px !important;
+  }
+  .apply-page-head-main h1 {
+    font-size: 16px !important;
+    line-height: 1.3 !important;
+    margin: 0 !important;
+  }
+  .apply-page-head-main p {
+    font-size: 11px !important;
+    line-height: 1.4 !important;
+    margin: 5px 0 0 0 !important;
+    gap: 4px !important;
+  }
+  .apply-job-id {
+    font-size: 10.5px !important;
+    padding: 6px 9px !important;
+    margin-top: 8px !important;
+    border-radius: 16px !important;
+  }
+}
+
+
+/* ===== APPLY FOR <-> STEP 1 TO 7 - GAP ===== */
+@media (max-width: 360px) {
+  .apply-page-head {
+    margin-bottom: 24px !important;
+  }
+  .apply-progress-wrap {
+    margin-top: 0 !important;
+    margin-bottom: 16px !important;
+  }
+}
+
+/* ===== APPLY FOR <-> STEP - GAP - STRONG FIX ===== */
+@media (max-width: 360px) {
+  .apply-page {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 24px !important;
+    padding: 12px 0 20px 0 !important;
+  }
+  .apply-page-head {
+    margin: 0 14px 0 14px !important;
+    padding-bottom: 14px !important;
+  }
+  .apply-progress-wrap {
+    margin: 0 14px 0 14px !important;
+  }
+  .apply-page-body {
+    padding: 0 14px 0 14px !important;
+    margin-top: 0 !important;
+  }
+}
+
+
+/* ===== DONHI BOX - LEFT + RIGHT MARGIN ===== */
+@media (max-width: 360px) {
+  .apply-page {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    overflow-x: hidden !important;
+  }
+
+  /* 1. Apply For Box */
+  .apply-page-head {
+    margin-left: 14px !important;
+    margin-right: 14px !important;
+    margin-top: 12px !important;
+    margin-bottom: 24px !important;
+    width: auto !important;
+    max-width: calc(100% - 28px) !important;
+    box-sizing: border-box !important;
+  }
+
+  /* 2. Step 1 to 7 Box */
+  .apply-progress-wrap {
+    margin-left: 14px !important;
+    margin-right: 14px !important;
+    margin-top: 0 !important;
+    margin-bottom: 16px !important;
+    width: auto !important;
+    max-width: calc(100% - 28px) !important;
+    box-sizing: border-box !important;
+  }
+}
+
+
+/* ===== APPLY FOR BOX - LEFT + RIGHT MARGIN - STRONG ===== */
+@media (max-width: 360px) {
+  body .apply-page {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+  body .apply-page > .apply-page-head {
+    margin-left: 16px !important;
+    margin-right: 16px !important;
+    margin-top: 12px !important;
+    margin-bottom: 24px !important;
+    width: auto !important;
+    max-width: none !important;
+    box-sizing: border-box !important;
+  }
+}
+/* ===== APPLY FOR BOX - BORDER REMOVE ===== */
+@media (max-width: 360px) {
+  body .apply-page > .apply-page-head {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+  }
+}
+
+
+/* ===== APPLY FOR BOX - PADDING ===== */
+@media (max-width: 360px) {
+  body .apply-page > .apply-page-head {
+    padding: 16px !important;
+    margin-left: 16px !important;
+    margin-right: 16px !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+}
+
+/* ===== APPLY FOR BOX - BORDER ADD ===== */
+@media (max-width: 360px) {
+  body .apply-page > .apply-page-head {
+    border: 2px solid #111827 !important;
+    border-radius: 16px !important;
+    padding: 16px !important;
+    margin-left: 16px !important;
+    margin-right: 16px !important;
+    box-shadow: none !important;
+  }
+}
+
+/* ===== 360px - JOB APPLY FULL RESPONSIVE ===== */
+@media (max-width: 360px) {
+  .apply-page {
+    padding: 12px 0 20px 0 !important;
+    overflow-x: hidden !important;
+  }
+
+  /* 1. Apply For Box - Middle + Border + Padding */
+  .apply-page-head {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 8px !important;
+    margin: 0 16px 16px 16px !important;
+    padding: 16px !important;
+    border: 2px solid #111827 !important;
+    border-radius: 16px !important;
+    width: auto !important;
+  }
+  .apply-page-head button {
+    width: 36px !important; height: 36px !important;
+  }
+  .apply-page-head-main h1 {
+    font-size: 20px !important;
+    line-height: 1.3 !important;
+  }
+  .apply-page-head-main p {
+    font-size: 12px !important;
+    flex-wrap: wrap !important;
+    line-height: 1.5 !important;
+  }
+  .apply-job-id {
+    align-self: flex-start !important;
+    font-size: 11px !important;
+  }
+
+  /* 2. Progress + Stepper */
+  .apply-progress-wrap {
+    margin: 0 16px 16px 16px !important;
+    padding: 0 !important;
+  }
+  .apply-progress-top {
+    font-size: 12px !important;
+  }
+  .apply-stepper {
+    gap: 2px !important;
+    overflow-x: auto !important;
+    justify-content: flex-start !important;
+    padding-bottom: 4px !important;
+  }
+  .apply-step {
+    min-width: 38px !important;
+  }
+  .apply-step span {
+    width: 30px !important; height: 30px !important;
+    font-size: 12px !important;
+  }
+  .apply-step label {
+    display: none !important;
+  }
+  .apply-step.active label {
+    display: block !important;
+    font-size: 10px !important;
+  }
+
+  /* 3. Body - Single Column */
+  .apply-page-body {
+    flex-direction: column !important;
+    padding: 0 16px !important;
+    gap: 16px !important;
+  }
+  .apply-page-main, .apply-sidebar {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  /* 4. Card */
+  .apply-card {
+    padding: 16px !important;
+    border-radius: 16px !important;
+  }
+  .apply-card-head {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 8px !important;
+  }
+  .apply-card-head h2 { font-size: 18px !important; }
+  .apply-card-head p { font-size: 13px !important; }
+  .apply-step-badge { font-size: 10px !important; }
+
+  /* 5. Grid -> 1 Column */
+  .apply-grid-2 {
+    grid-template-columns: 1fr !important;
+    gap: 12px !important;
+  }
+  .apply-field label { font-size: 13px !important; }
+  .apply-field input,
+  .apply-field select,
+  .apply-field textarea {
+    font-size: 14px !important;
+    padding: 12px !important;
+    width: 100% !important;
+  }
+
+  /* WhatsApp */
+  .whatsapp-top {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 6px !important;
+  }
+
+  /* Radio Grid */
+  .apply-radio-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Tags */
+  .apply-tags {
+    gap: 8px !important;
+  }
+  .apply-tags button {
+    font-size: 12px !important;
+    padding: 8px 10px !important;
+  }
+
+  /* Upload */
+  .apply-upload {
+    flex-direction: column !important;
+    text-align: center !important;
+    padding: 16px !important;
+  }
+  .apply-upload-btn { width: 100% !important; }
+
+  /* Review */
+  .apply-review > div {
+    grid-template-columns: 1fr !important;
+    gap: 2px !important;
+  }
+  .apply-review span { font-size: 12px !important; }
+  .apply-review b {
+    font-size: 13px !important;
+    word-break: break-word !important;
+  }
+
+  /* 6. Footer - Back / Continue */
+  .apply-footer {
+    flex-wrap: wrap !important;
+    gap: 10px !important;
+  }
+  .apply-footer-hint { display: none !important; }
+  .apply-back, .apply-continue {
+    flex: 1 !important;
+    font-size: 13px !important;
+    padding: 12px 8px !important;
+    justify-content: center !important;
+  }
+
+  /* 7. Sidebar - Khali */
+  .apply-summary, .apply-tips, .apply-help {
+    padding: 16px !important;
+  }
+
+  /* 8. Success Page */
+  .apply-success-page {
+    margin: 0 16px !important;
+    padding: 24px 16px !important;
+  }
+  .apply-success-actions {
+    flex-direction: column !important;
+  }
+  .apply-success-actions button { width: 100% !important; }
+
+  .apply-error {
+    margin: 0 16px 12px 16px !important;
+    font-size: 13px !important;
+  }
+}
+
+/* ===== 360px - APPLY NOW PROPER MIDDLE ===== */
+@media (max-width: 360px) {
+  /* Ready to make an impact - Card */
+  .cta-card,
+  .impact-card,
+  .apply-now-card {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    padding: 20px 16px !important;
+  }
+
+  /* Button - Proper Middle */
+  .cta-card a,
+  .cta-card button,
+  .impact-card a,
+  .impact-card button,
+  .apply-now-card a,
+  .apply-now-card button {
+    width: 200px !important;
+    max-width: 100% !important;
+    margin: 16px auto 0 auto !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    padding: 13px 20px !important;
+    font-size: 15px !important;
+  }
+}
+
+
+/* ===== 360px - JOB CARD PROPERLY ALIGN ===== */
+@media (max-width: 360px) {
+  /* Card */
+  .job-card,
+  .career-card,
+  .position-card {
+    padding: 18px 16px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+  }
+
+  /* 01 - Madhe */
+  .job-card .job-number,
+  .job-card .card-number,
+  .career-card .card-number,
+  .job-number,
+  .card-num {
+    text-align: center !important;
+    width: 100% !important;
+    display: block !important;
+    margin-bottom: 4px !important;
+  }
+
+  /* Pratyek Row - Icon + Text Proper */
+  .job-card .job-meta,
+  .job-card .meta-row,
+  .job-card .info-row,
+  .career-card .meta-row,
+  .job-meta-item,
+  .meta-item {
+    display: flex !important;
+    align-items: flex-start !important;
+    gap: 10px !important;
+    width: 100% !important;
+    text-align: left !important;
+  }
+
+  /* Icon - Fixed Size, Halnar Nahi */
+  .job-card .job-meta svg,
+  .job-card .meta-row svg,
+  .job-card .info-row svg,
+  .job-meta-item svg {
+    flex-shrink: 0 !important;
+    width: 18px !important;
+    height: 18px !important;
+    margin-top: 3px !important;
+  }
+
+  /* Text - Ekach Line Madhe */
+  .job-card .job-meta > div,
+  .job-card .meta-row > div,
+  .job-card .info-row > div {
+    display: flex !important;
+    flex-direction: column !important;
+    line-height: 1.3 !important;
+  }
+}
+
+/* ===== WhatsApp - Gender Sarkha Left ✅ ===== */
+.apply-page .whatsapp-field{
+  text-align: left !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+.apply-page .whatsapp-top{
+  display: flex !important;
+  flex-direction: row !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  gap: 8px !important;
+  width: 100% !important;
+  text-align: left !important;
+  border: none !important;
+  background: transparent !important;
+  margin-bottom: 8px !important;
+}
+.apply-page .whatsapp-top > label:first-child{
+  text-align: left !important;
+  margin: 0 !important;
+  flex: 1 !important;
+}
+.apply-page .apply-check{
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  white-space: nowrap !important;
+  margin: 0 !important;
+  font-size: 13px !important;
+  color: #2563eb !important;
+}
+.apply-page .whatsapp-field > input{
+  width: 100% !important;
+  display: block !important;
+}
+
+
+/* ======================================================
+   APPLY PAGE - PROPERLY MANAGE - FINAL ✅
+   ====================================================== */
+
+/* 1. Page - Donhi Bajula Saman Margin */
+.apply-page,
+.job-apply-page,
+.application-page{
+  max-width: 1366px !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+  padding: 20px 48px 40px 48px !important;
+  box-sizing: border-box !important;
+  overflow-x: hidden !important;
+}
+
+/* 2. Main Layout - Form Left + Sidebar Right - Side By Side */
+.apply-page > div,
+.job-apply-page > div,
+.application-layout,
+.apply-layout,
+.apply-container{
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: flex-start !important;
+  gap: 24px !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+/* 3. Left Form - Motha */
+.apply-page form,
+.job-apply-page form,
+.apply-form,
+.application-form,
+.apply-main{
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  width: auto !important;
+  max-width: none !important;
+}
+
+/* 4. Right Sidebar - 320px Fixed - Khali Nako */
+.apply-sidebar,
+.job-apply-sidebar,
+.application-sidebar,
+.apply-page aside,
+.job-apply-page aside{
+  width: 320px !important;
+  min-width: 320px !important;
+  max-width: 320px !important;
+  flex-shrink: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 16px !important;
+  position: sticky !important;
+  top: 20px !important;
+}
+
+/* 5. Sidebar Che 3 Box - Full Width - Lahan Nako */
+.apply-sidebar > div,
+.job-apply-sidebar > div,
+.application-sidebar > div{
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 20px !important;
+  border: 1.5px solid #111827 !important;
+  border-radius: 14px !important;
+  background: #fff !important;
+  box-sizing: border-box !important;
+}
+
+/* 6. Profiles Form - 2 Input Side By Side */
+.apply-page .form-row,
+.job-apply-page .form-row,
+.profile-row{
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 16px !important;
+  width: 100% !important;
+}
+.apply-page input,
+.job-apply-page input{
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+/* 7. Back / Step / Continue - Ekach Line Madhe */
+.apply-page .form-actions,
+.job-apply-page .form-actions,
+.apply-footer{
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 12px !important;
+  width: 100% !important;
+  margin-top: 16px !important;
+}
+
+/* 8. Job Summary - Row Proper */
+.job-summary > div,
+.job-summary-row{
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  gap: 10px !important;
+  width: 100% !important;
+}
+.job-summary > div span:last-child,
+.job-summary-row span:last-child{
+  text-align: right !important;
+  white-space: nowrap !important;
+}
+
+/* 9. Floating Button - Form Var Nako */
+.apply-page ~ [class*="float"],
+.job-apply-page ~ [class*="float"]{
+  right: 12px !important;
+  z-index: 999 !important;
+}
+
+/* ======================================================
+   TABLET - 1024
+   ====================================================== */
+@media (max-width: 1024px){
+  .apply-page, .job-apply-page, .application-page{
+    padding-left: 32px !important;
+    padding-right: 32px !important;
+  }
+  .apply-sidebar, .job-apply-sidebar, .application-sidebar{
+    width: 300px !important;
+    min-width: 300px !important;
+    max-width: 300px !important;
+  }
+}
+
+/* ======================================================
+   MOBILE - 768 - Khali Khali
+   ====================================================== */
+@media (max-width: 768px){
+  .apply-page, .job-apply-page, .application-page{
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+  .apply-page > div,
+  .job-apply-page > div,
+  .application-layout, .apply-layout{
+    flex-direction: column !important;
+    gap: 16px !important;
+  }
+  .apply-sidebar, .job-apply-sidebar, .application-sidebar,
+  .apply-page aside, .job-apply-page aside{
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    position: static !important;
+  }
+  .apply-page .form-row, .job-apply-page .form-row{
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ======================================================
+   1 TO 7 STEPS - PROPERLY MANAGE - FINAL ✅
+   ====================================================== */
+
+/* 1. Stepper Cha Motha Box - Full Width */
+.apply-page .stepper,
+.apply-page .steps-bar,
+.apply-page .step-indicator,
+.job-apply-page .stepper{
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: flex-start !important;
+  justify-content: space-between !important;
+  gap: 0 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  padding: 16px 20px 14px 20px !important;
+  box-sizing: border-box !important;
+  overflow: visible !important;
+}
+
+/* 2. Pratyek Step - Saman Width - 7 Steps = 1/7 */
+.apply-page .stepper > div,
+.apply-page .steps-bar > div,
+.apply-page .step-item,
+.job-apply-page .step-item{
+  flex: 1 1 0 !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  text-align: center !important;
+  gap: 6px !important;
+  position: relative !important;
+  padding: 0 4px !important;
+  box-sizing: border-box !important;
+}
+
+/* 3. Step Cha Circle - Saman Size */
+.apply-page .step-item > div:first-child,
+.apply-page .stepper > div > div:first-child,
+.apply-page .step-circle,
+.apply-page .step-icon{
+  width: 36px !important;
+  height: 36px !important;
+  min-width: 36px !important;
+  min-height: 36px !important;
+  border-radius: 50% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 14px !important;
+  flex-shrink: 0 !important;
+  margin: 0 auto !important;
+  position: relative !important;
+  z-index: 2 !important;
+  background: #eef2f7 !important;
+  color: #8aa0b8 !important;
+  border: 1.5px solid #dbe7f3 !important;
+}
+
+/* 4. Active Step - 1 Number - Blue */
+.apply-page .step-item.active > div:first-child,
+.apply-page .step-item.completed > div:first-child,
+.apply-page .stepper > div:first-child > div:first-child{
+  background: #0a6cff !important;
+  color: #fff !important;
+  border-color: #0a6cff !important;
+  box-shadow: 0 4px 12px rgba(10,108,255,0.25) !important;
+}
+
+/* 5. Step Cha Nav - 2 Line Nako - 1 Line */
+.apply-page .step-item span,
+.apply-page .stepper > div span,
+.apply-page .step-label{
+  font-size: 11.5px !important;
+  line-height: 1.3 !important;
+  font-weight: 600 !important;
+  color: #4a5a6a !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  max-width: 100% !important;
+  text-align: center !important;
+  display: block !important;
+}
+.apply-page .step-item.active span,
+.apply-page .stepper > div:first-child span{
+  color: #0a1931 !important;
+  font-weight: 800 !important;
+}
+
+/* 6. Madhli Line - Step La Jodnari */
+.apply-page .step-item:not(:last-child)::after,
+.apply-page .stepper > div:not(:last-child)::after{
+  content: "" !important;
+  position: absolute !important;
+  top: 18px !important;
+  left: calc(50% + 22px) !important;
+  width: calc(100% - 44px) !important;
+  height: 2px !important;
+  background: #dbe7f3 !important;
+  z-index: 1 !important;
+}
+
+/* 7. Left La Step 1 of 7 + 0% - Right La Stepper */
+.apply-page .steps-top,
+.job-apply-page .steps-top{
+  display: flex !important;
+  align-items: center !important;
+  gap: 16px !important;
+  width: 100% !important;
+}
+.apply-page .steps-top > div:first-child{
+  flex-shrink: 0 !important;
+  min-width: 110px !important;
+}
+.apply-page .steps-top > div:last-child{
+  flex: 1 !important;
+}
+
+/* ======================================================
+   TABLET - 1024 - Nav Lahan
+   ====================================================== */
+@media (max-width: 1024px){
+  .apply-page .step-item span,
+  .apply-page .stepper > div span{
+    font-size: 10.5px !important;
+  }
+  .apply-page .step-item > div:first-child{
+    width: 32px !important;
+    height: 32px !important;
+    min-width: 32px !important;
+    min-height: 32px !important;
+    font-size: 13px !important;
+  }
+}
+
+/* ======================================================
+   MOBILE - 768 - Scroll Nako - 7 Steps Ekach Line
+   ====================================================== */
+@media (max-width: 768px){
+  .apply-page .stepper,
+  .apply-page .steps-bar{
+    padding: 12px 8px 10px 8px !important;
+    gap: 0 !important;
+    overflow-x: auto !important;
+  }
+  .apply-page .step-item,
+  .apply-page .stepper > div{
+    min-width: 68px !important;
+    padding: 0 2px !important;
+  }
+  .apply-page .step-item span{
+    font-size: 9.5px !important;
+    white-space: normal !important;
+    line-height: 1.2 !important;
+  }
+  .apply-page .step-item > div:first-child{
+    width: 30px !important;
+    height: 30px !important;
+    min-width: 30px !important;
+    min-height: 30px !important;
+    font-size: 12px !important;
+  }
+  .apply-page .step-item:not(:last-child)::after{
+    left: calc(50% + 18px) !important;
+    width: calc(100% - 36px) !important;
+    top: 15px !important;
+  }
+}
+
+/* Keep application cards and fields consistent on narrow screens. */
+body .apply-page > .apply-page-head,
+body .apply-page > .apply-progress-wrap,
+body .apply-page .apply-card,
+body .apply-page .apply-summary,
+body .apply-page .apply-tips,
+body .apply-page .apply-help,
+body .apply-page .apply-success-page {
+  border: 1px solid #dbe3eb !important;
+  outline: none !important;
+  border-radius: 16px !important;
+  background: #fff !important;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, .04) !important;
+}
+
+body .apply-page .apply-field input:not([type="checkbox"]),
+body .apply-page .apply-field select,
+body .apply-page .apply-field textarea {
+  border: 1px solid #cbd5e1 !important;
+  border-radius: 10px !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+body .apply-page .apply-field input:not([type="checkbox"]):focus,
+body .apply-page .apply-field select:focus,
+body .apply-page .apply-field textarea:focus {
+  border-color: #2563eb !important;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, .12) !important;
+}
+
+body .apply-page .apply-radio-grid label,
+body .apply-page .apply-upload,
+body .apply-page .apply-tags button {
+  border: 1px solid #dbe3eb !important;
+}
+
+@media (max-width: 480px) {
+  body .apply-page {
+    display: block !important;
+    width: 100% !important;
+    padding: 12px 0 24px !important;
+    gap: 0 !important;
+  }
+
+  body .apply-page > .apply-page-head {
+    width: auto !important;
+    max-width: none !important;
+    margin: 0 16px 12px !important;
+    padding: 16px !important;
+  }
+
+  body .apply-page > .apply-progress-wrap {
+    width: auto !important;
+    max-width: none !important;
+    margin: 0 16px 16px !important;
+    padding: 14px 12px 8px !important;
+  }
+
+  body .apply-page .apply-progress-top,
+  body .apply-page .apply-progress-bar {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  body .apply-page > .apply-page-body {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 16px 24px !important;
+    gap: 16px !important;
+  }
+
+  body .apply-page .apply-page-main,
+  body .apply-page .apply-sidebar {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+
+  body .apply-page .apply-card {
+    width: 100% !important;
+    margin: 0 0 16px !important;
+    padding: 20px 16px !important;
+  }
+
+  body .apply-page .apply-field input:not([type="checkbox"]),
+  body .apply-page .apply-field select,
+  body .apply-page .apply-field textarea {
+    width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  body .apply-page .whatsapp-field {
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 0 16px !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+  }
+
+  body .apply-page .whatsapp-field > input {
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  body .apply-page .whatsapp-top {
+    align-items: flex-start !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+  }
+
+  body .apply-page .apply-error {
+    margin: 0 16px 12px !important;
+  }
+
+  body .apply-page .apply-success-page {
+    margin: 0 16px 16px !important;
+  }
+}
+
+@media (min-width: 361px) and (max-width: 480px) {
+  body .apply-page > .apply-progress-wrap {
+    width: auto !important;
+    margin-left: 16px !important;
+    margin-right: 16px !important;
+  }
+
+  body .apply-page .apply-step {
+    flex: 1 1 0 !important;
+    min-width: 0 !important;
+    padding-left: 1px !important;
+    padding-right: 1px !important;
+  }
+
+  body .apply-page .apply-step label {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: 9px !important;
+    line-height: 1.2 !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+  }
+}
+
+@media (max-width: 400px) {
+  body .apply-page > .apply-page-head,
+  body .apply-page > .apply-progress-wrap,
+  body .apply-page .apply-card,
+  body .apply-page .apply-summary,
+  body .apply-page .apply-tips,
+  body .apply-page .apply-help,
+  body .apply-page .apply-success-page {
+    border: 1.5px solid #cbd5e1 !important;
+    outline: none !important;
+  }
+
+  body .apply-page .apply-field input:not([type="checkbox"]),
+  body .apply-page .apply-field select,
+  body .apply-page .apply-field textarea {
+    border: 1px solid #94a3b8 !important;
+  }
+
+  body .apply-page .apply-field input:not([type="checkbox"]):focus,
+  body .apply-page .apply-field select:focus,
+  body .apply-page .apply-field textarea:focus {
+    border-color: #2563eb !important;
+  }
+
+  body .apply-page .apply-radio-grid label:not(.active),
+  body .apply-page .apply-upload,
+  body .apply-page .apply-tags button:not(.selected) {
+    border: 1px solid #cbd5e1 !important;
+  }
+}
